@@ -58,7 +58,7 @@ A comprehensive Flutter application for bus management system, designed to strea
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/way-buss.git
+   git clone https://github.com/deepaksaini28/way_buss_flutter_app.git
    cd way-buss
    ```
 
