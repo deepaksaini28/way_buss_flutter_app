@@ -134,9 +134,7 @@ lib/
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📝 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 🙏 Acknowledgments
 
@@ -144,9 +142,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Google Maps for location services
 - Open source community for various packages
 
-## 📞 Support
-
-For support, email support@waybuss.com or create an issue in this repository.
 
 ---
 
